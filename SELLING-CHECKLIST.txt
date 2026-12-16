@@ -1,0 +1,9 @@
+SELLING - PER BUYER
+[ ] Buyer paid
+[ ] New Vercel project for THIS buyer only
+[ ] New Supabase project for THIS buyer only
+[ ] Run supabase-schema.sql in buyer's Supabase
+[ ] Set buyer's env vars in Vercel
+[ ] Deploy, give buyer OWN link
+[ ] Test: Add Creator in Buyer A link must NOT appear in Buyer B link
+[ ] Never share demo link as product
