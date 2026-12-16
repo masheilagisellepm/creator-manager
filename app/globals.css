@@ -1,0 +1,21 @@
+
+*{box-sizing:border-box} body{margin:0;background:#1a1a1e;color:#e8e8ea;font-family:Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none} button{cursor:pointer}
+.layout{display:flex;min-height:100vh}
+.rail{width:64px;background:#141417;display:flex;flex-direction:column;align-items:center;padding:14px 0;gap:18px;border-right:1px solid #2a2a2f}
+.rail button{width:40px;height:40px;border-radius:12px;border:0;background:transparent;font-size:18px;color:#a1a1aa}
+.rail button.active{background:#2a2a2f;color:#fff}
+.sidebar{width:260px;background:#1c1c20;padding:16px;border-right:1px solid #2a2a2f}
+.main{flex:1;padding:24px;max-width:1100px;margin:0 auto;width:100%}
+.card{background:#232328;border:1px solid #2e2e33;border-radius:16px;padding:18px;margin-bottom:16px}
+.pill{padding:6px 12px;border-radius:999px;background:#2a2a2f;border:1px solid #333;display:inline-block;font-size:13px}
+input,select,textarea{background:#141417;border:1px solid #333;color:#fff;border-radius:10px;padding:10px 12px;width:100%}
+table{width:100%;border-collapse:collapse} th{ text-align:left;color:#a1a1aa;font-size:12px;padding:12px} td{padding:12px;border-top:1px solid #2a2a2f;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{aspect-ratio:3/4;border-radius:14px;background:linear-gradient(135deg,#3a2a2a,#2a2a3a,#1a2a2a);display:flex;align-items:center;justify-content:center;color:#888;font-size:12px;text-align:center;padding:10px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.btn{padding:10px 16px;border-radius:12px;border:0;background:#fff;color:#000;font-weight:600}
+.btn-ghost{background:#2a2a2f;color:#fff}
+.flyout{position:fixed;left:64px;top:0;bottom:0;width:280px;background:#222227;border-right:1px solid #333;padding:20px;z-index:20}
+.flyout h3{margin:0 0 14px} .flyout a{display:block;padding:10px 12px;border-radius:10px;margin-bottom:4px} .flyout a:hover{background:#2a2a2f}
+.ai{position:fixed;right:20px;bottom:20px;z-index:50} .ai-panel{position:fixed;right:20px;bottom:80px;width:340px;background:#222227;border:1px solid #333;border-radius:16px;padding:16px;z-index:50}
